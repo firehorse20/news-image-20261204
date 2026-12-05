@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World Today — 4 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; background: #fff; }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; color: #111; }
+  .page { width: 1024px; height: 1024px; padding: 10px 16px 8px; }
+  .topstrip { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: 2px; color: #444; border-bottom: 2px solid #111; padding-bottom: 4px; }
+  .masthead { text-align: center; }
+  .masthead h1 { font-family: Georgia, "Times New Roman", serif; font-size: 58px; line-height: 1.02; letter-spacing: 1px; padding-top: 3px; }
+  .dateline { color: #c00; font-size: 21px; font-weight: 700; letter-spacing: 4px; padding-top: 1px; }
+  .subline { font-size: 13px; color: #555; font-style: italic; padding: 1px 0 4px; }
+  .utcbar { display: flex; border-top: 2px solid #111; border-bottom: 2px solid #111; margin-bottom: 8px; }
+  .utcbar div { flex: 1; text-align: center; font-size: 11px; letter-spacing: 1px; padding: 4px 0; border-right: 1px solid #999; }
+  .utcbar div:last-child { border-right: none; }
+  .utcbar b { color: #c00; }
+  .region { font-size: 10px; font-weight: 700; letter-spacing: 1px; color: #c00; }
+  .region .upd { color: #111; }
+  /* Lead: US jobs report, with illustration scene on the right */
+  .lead { display: flex; border-bottom: 1px solid #999; padding-bottom: 5px; margin-bottom: 5px; }
+  .lead-text { flex: 1; padding-right: 14px; }
+  .lead-text h2 { font-family: Georgia, serif; font-size: 22px; line-height: 1.08; padding: 2px 0; }
+  .lead-text .dek { font-size: 14px; line-height: 1.25; color: #333; }
+  .lead-text .claim { font-size: 11.5px; line-height: 1.3; color: #555; font-style: italic; padding-top: 2px; }
+  .lead-text .claim b { color: #c00; font-style: normal; }
+  .scene { width: 250px; flex: none; border-left: 1px solid #ccc; padding-left: 10px; }
+  .scene svg { display: block; }
+  .scene .cap { font-size: 10px; color: #666; text-align: center; padding-top: 1px; }
+  /* Two-lead row */
+  .row2 { display: flex; border-bottom: 1px solid #999; padding-bottom: 4px; margin-bottom: 4px; }
+  .row2 .tile { flex: 1; padding-right: 12px; }
+  .row2 .tile + .tile { border-left: 1px solid #ccc; padding-left: 12px; }
+  .row2 h3 { font-family: Georgia, serif; font-size: 17px; line-height: 1.1; padding: 1px 0; }
+  .row2 .dek { font-size: 13px; line-height: 1.25; color: #333; }
+  /* Three-tile row */
+  .row3 { display: flex; border-bottom: 2px solid #111; padding-bottom: 4px; margin-bottom: 4px; }
+  .row3 .tile { flex: 1; padding-right: 10px; }
+  .row3 .tile + .tile { border-left: 1px solid #ccc; padding-left: 10px; }
+  .row3 h3 { font-family: Georgia, serif; font-size: 15px; line-height: 1.12; padding: 1px 0; }
+  .row3 .dek { font-size: 12.5px; line-height: 1.25; color: #333; }
+  /* Map */
+  .maphead { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; padding-bottom: 2px; }
+  .map { position: relative; height: 82px; border-top: 1px solid #bbb; border-bottom: 1px solid #bbb; margin-bottom: 5px;
+    background: linear-gradient(#fafafa, #f2f2f2); }
+  .map .zone { position: absolute; font-size: 10px; letter-spacing: 2px; color: #999; }
+  .map .dot { position: absolute; width: 7px; height: 7px; background: #c00; border-radius: 50%; }
+  .map .lbl { position: absolute; font-size: 10.5px; font-weight: 700; letter-spacing: 0.5px; }
+  /* Story grid */
+  .grid { display: flex; flex-wrap: wrap; }
+  .cell { width: 33.333%; padding: 2px 10px 2px 0; border-bottom: 1px solid #ddd; }
+  .cell:nth-child(3n+2) { padding-left: 10px; border-left: 1px solid #eee; }
+  .cell:nth-child(3n) { padding-left: 10px; border-left: 1px solid #eee; }
+  .cell h4 { font-size: 13.5px; line-height: 1.15; padding: 1px 0; }
+  .cell .dek { font-size: 12px; line-height: 1.25; color: #444; }
+  .footer { display: flex; justify-content: space-between; border-top: 2px solid #111; margin-top: 4px; padding-top: 2px; font-size: 10.5px; color: #555; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topstrip"><span>THE WORLD IN ONE PAGE</span><span>36 STORIES &middot; 12 REGIONS</span></div>
+  <div class="masthead">
+    <h1>THE WORLD TODAY</h1>
+    <div class="dateline">FRIDAY, 4 DECEMBER 2026</div>
+    <div class="subline">One day &middot; One page &middot; Every story dated 4 December 2026 unless marked [update]</div>
+  </div>
+  <div class="utcbar">
+    <div><b>00&ndash;06 UTC</b> &middot; ASIA&rsquo;S DAY BEGINS</div>
+    <div><b>06&ndash;12 UTC</b> &middot; EUROPE OPENS</div>
+    <div><b>12&ndash;18 UTC</b> &middot; AMERICAS AT NOON</div>
+    <div><b>18&ndash;24 UTC</b> &middot; THE DAY CLOSES</div>
+  </div>
+
+  <div class="lead">
+    <div class="lead-text">
+      <div class="region">US &middot; WASHINGTON</div>
+      <h2>US jobs fall; payrolls shrink by 6,000</h2>
+      <div class="dek">First monthly drop since 2020; jobless rate eases to 4.0%.</div>
+      <div class="claim"><b>CLAIM:</b> &minus;6,000 vs +90,000 expected &middot; Sept&ndash;Oct revised down 78,000 &middot; 178,000 left the workforce.</div>
+    </div>
+    <div class="scene">
+      <svg width="238" height="86" viewBox="0 0 238 86" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bar chart of US payrolls: expected plus 90,000, actual minus 6,000">
+        <rect x="10" y="72" width="218" height="2" fill="#111"/>
+        <rect x="30" y="34" width="42" height="38" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+        <rect x="96" y="58" width="42" height="14" fill="#c00" stroke="#111" stroke-width="1.5"/>
+        <rect x="162" y="10" width="42" height="62" fill="#d8d8d8" stroke="#111" stroke-width="1.5"/>
+        <text x="51" y="28" font-size="11" font-weight="bold" fill="#1f4e79" text-anchor="middle" font-family="Arial">+90,000</text>
+        <text x="117" y="52" font-size="11" font-weight="bold" fill="#c00" text-anchor="middle" font-family="Arial">&minus;6,000</text>
+        <text x="183" y="6" font-size="9" fill="#555" text-anchor="middle" font-family="Arial">OCT PEAK</text>
+        <text x="51" y="83" font-size="9" fill="#111" text-anchor="middle" font-family="Arial">EXPECTED</text>
+        <text x="117" y="83" font-size="9" fill="#111" text-anchor="middle" font-family="Arial">ACTUAL</text>
+        <text x="183" y="83" font-size="9" fill="#111" text-anchor="middle" font-family="Arial">OCT HIGH</text>
+        <line x1="150" y1="12" x2="150" y2="72" stroke="#ccc" stroke-width="1"/>
+      </svg>
+      <div class="cap">US nonfarm payrolls, November &mdash; BLS report</div>
+    </div>
+  </div>
+
+  <div class="row2">
+    <div class="tile">
+      <div class="region">MARKETS &middot; CRYPTO</div>
+      <h3>Bitcoin falls below $50,000</h3>
+      <div class="dek">First time since Aug 2024; down ~60% from Oct peak.</div>
+    </div>
+    <div class="tile">
+      <div class="region">EUROPE &middot; SAROV</div>
+      <h3>Blast kills 5 at Russia&rsquo;s Sarov nuclear lab</h3>
+      <div class="dek">Thu evening fire, reported Fri; no radiation, IAEA told.</div>
+    </div>
+  </div>
+
+  <div class="row3">
+    <div class="tile">
+      <div class="region">AMERICAS &middot; CARACAS</div>
+      <h3>Gonz&aacute;lez returns to Venezuela</h3>
+      <div class="dek">Back after 27 months&rsquo; exile, greeted by Machado.</div>
+    </div>
+    <div class="tile">
+      <div class="region">UKRAINE &middot; KYIV</div>
+      <h3>New Kyiv attack kills 2, injures 8</h3>
+      <div class="dek">Evening ballistic strike on Day of Mourning.</div>
+    </div>
+    <div class="tile">
+      <div class="region">MIDDLE EAST &middot; TEHRAN</div>
+      <h3>Iran takes US blockade to UN council</h3>
+      <div class="dek">Tehran protests naval blockade at Security Council.</div>
+    </div>
+  </div>
+
+  <div class="maphead">WHERE IT HAPPENED &mdash; 4 DECEMBER 2026</div>
+  <div class="map">
+    <span class="zone" style="left:18px;top:6px;">NORTH AMERICA</span>
+    <span class="zone" style="left:330px;top:6px;">EUROPE</span>
+    <span class="zone" style="left:480px;top:74px;">AFRICA</span>
+    <span class="zone" style="left:720px;top:6px;">ASIA</span>
+    <span class="dot" style="left:150px;top:42px;"></span><span class="lbl" style="left:128px;top:24px;">WASHINGTON</span>
+    <span class="dot" style="left:180px;top:66px;"></span>
+    <span class="dot" style="left:250px;top:30px;"></span>
+    <span class="dot" style="left:330px;top:52px;"></span><span class="lbl" style="left:318px;top:62px;">BERLIN</span>
+    <span class="dot" style="left:420px;top:30px;"></span><span class="lbl" style="left:408px;top:14px;">KYIV</span>
+    <span class="dot" style="left:445px;top:48px;"></span>
+    <span class="dot" style="left:470px;top:34px;"></span>
+    <span class="dot" style="left:520px;top:44px;"></span><span class="lbl" style="left:505px;top:56px;">GAZA</span>
+    <span class="dot" style="left:560px;top:60px;"></span>
+    <span class="dot" style="left:600px;top:36px;"></span>
+    <span class="dot" style="left:640px;top:52px;"></span>
+    <span class="dot" style="left:690px;top:28px;"></span>
+    <span class="dot" style="left:720px;top:48px;"></span>
+    <span class="dot" style="left:760px;top:34px;"></span><span class="lbl" style="left:738px;top:16px;">BEIJING</span>
+    <span class="dot" style="left:800px;top:56px;"></span>
+    <span class="dot" style="left:840px;top:30px;"></span>
+    <span class="dot" style="left:880px;top:48px;"></span><span class="lbl" style="left:862px;top:30px;">TOKYO</span>
+    <span class="dot" style="left:910px;top:34px;"></span>
+    <span class="dot" style="left:940px;top:52px;"></span>
+    <span class="dot" style="left:200px;top:68px;"></span><span class="lbl" style="left:184px;top:72px;">CARACAS</span>
+    <span class="dot" style="left:380px;top:68px;"></span>
+    <span class="dot" style="left:480px;top:64px;"></span>
+    <span class="dot" style="left:540px;top:66px;"></span>
+    <span class="dot" style="left:660px;top:64px;"></span>
+    <span class="dot" style="left:740px;top:68px;"></span>
+    <span class="dot" style="left:820px;top:66px;"></span>
+    <span class="dot" style="left:900px;top:68px;"></span>
+    <span class="dot" style="left:120px;top:60px;"></span>
+    <span class="dot" style="left:290px;top:70px;"></span>
+    <span class="dot" style="left:580px;top:22px;"></span>
+    <span class="dot" style="left:960px;top:60px;"></span>
+    <span class="dot" style="left:60px;top:30px;"></span>
+  </div>
+
+  <div class="grid">
+    <div class="cell"><div class="region">EUROPE</div><h4>Berlin summons Russian envoy</h4><div class="dek">Pledges more IRIS-T after embassy hit.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>EU asylum &ldquo;solidarity pool&rdquo;</h4><div class="dek">30,000 relocations or &euro;600m for 2027.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>Serbia SNS boycotts 27 Dec vote</h4><div class="dek">Student List now the favourite.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>EU widens checks on ~670 shadow ships</h4><div class="dek">Russian oil fleet under scrutiny.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>Estonia closes border over sabotage plots</h4><div class="dek">Russia accused of arson schemes.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>Italy general strike halts rail, schools</h4><div class="dek">Transport and classes stopped.</div></div>
+    <div class="cell"><div class="region">UKRAINE <span class="upd">[UPDATE]</span></div><h4>Kyiv holds Day of Mourning</h4><div class="dek">14 killed in Kyiv over two days.</div></div>
+    <div class="cell"><div class="region">UKRAINE</div><h4>Russia claims 900+ drones downed</h4><div class="dek">Moscow reports overnight tally.</div></div>
+    <div class="cell"><div class="region">UKRAINE</div><h4>Moscow summons UK, France envoys</h4><div class="dek">Fake Macron call transcript row.</div></div>
+    <div class="cell"><div class="region">MIDDLE EAST</div><h4>Senate GOP open to limiting Iran war</h4><div class="dek">Move to avert partial shutdown.</div></div>
+    <div class="cell"><div class="region">MIDDLE EAST</div><h4>Democrats move to block Saudi nuclear deal</h4><div class="dek">Two senators challenge Trump plan.</div></div>
+    <div class="cell"><div class="region">MIDDLE EAST</div><h4>Gaza force: 500 troops in 60 days</h4><div class="dek">US-led force stages from Rafah.</div></div>
+    <div class="cell"><div class="region">MIDDLE EAST</div><h4>Newborn dies of cold in Gaza</h4><div class="dek">Winter bites the strip&rsquo;s tents.</div></div>
+    <div class="cell"><div class="region">MIDDLE EAST</div><h4>Netanyahu coalition in turmoil</h4><div class="dek">Six MPs defect from Bennett&rsquo;s party.</div></div>
+    <div class="cell"><div class="region">GULF</div><h4>CLAIM: three tankers hit mines in Hormuz</h4><div class="dek">IRGC claim, not independently verified.</div></div>
+    <div class="cell"><div class="region">ASIA</div><h4>Kim returns home by armoured train</h4><div class="dek">After Xi talks in Beijing.</div></div>
+    <div class="cell"><div class="region">ASIA</div><h4>Trump and Xi to meet at G20</h4><div class="dek">Summit set for Dec 14&ndash;15.</div></div>
+    <div class="cell"><div class="region">ASIA</div><h4>Seoul shares jump on chip gains</h4><div class="dek">Kospi leads Asia higher.</div></div>
+    <div class="cell"><div class="region">ASIA</div><h4>Duterte trial hears Ressa testify</h4><div class="dek">Day 3 at The Hague.</div></div>
+    <div class="cell"><div class="region">AFRICA</div><h4>UN condemns Darfur drone strike</h4><div class="dek">Guterres &lsquo;appalled&rsquo; at Nyala hit.</div></div>
+    <div class="cell"><div class="region">AMERICAS</div><h4>Lula draws red line at Mercosur summit</h4><div class="dek">Brazil may go it alone on trade.</div></div>
+    <div class="cell"><div class="region">US <span class="upd">[UPDATE]</span></div><h4>Trump signs permitting reform</h4><div class="dek">BAAJA law speeds energy projects.</div></div>
+    <div class="cell"><div class="region">US</div><h4>Democrat flips Minnesota House seat</h4><div class="dek">Johnson wins by 317; Dems reach 260.</div></div>
+    <div class="cell"><div class="region">US</div><h4>Ex-NSA chief Bolton faces sentencing</h4><div class="dek">Today in federal court.</div></div>
+    <div class="cell"><div class="region">MARKETS</div><h4>Brent falls $2.39 to $92.94</h4><div class="dek">Oversupply drags oil lower.</div></div>
+    <div class="cell"><div class="region">MARKETS</div><h4>Nasdaq slides 2.4%; Nvidia sinks 8%</h4><div class="dek">OpenAI revenue miss rattles tech.</div></div>
+    <div class="cell"><div class="region">TECH</div><h4>OpenAI Q4 revenue missed targets</h4><div class="dek">WSJ: internal goals unmet.</div></div>
+    <div class="cell"><div class="region">TECH</div><h4>Tech giants urge faster encryption shift</h4><div class="dek">AI-era decryption risk cited.</div></div>
+    <div class="cell"><div class="region">SCIENCE <span class="upd">[UPDATE]</span></div><h4>Gaia maps Milky Way in finest detail</h4><div class="dek">2.8bn stars, 23 black holes found.</div></div>
+    <div class="cell"><div class="region">SPORT</div><h4>NBA Cup quarter-finals tip off</h4><div class="dek">76ers at Hawks, Spurs at Mavericks.</div></div>
+  </div>
+
+  <div class="footer"><span>THE WORLD TODAY &middot; FRIDAY 4 DECEMBER 2026</span><span>Sources: AP &middot; Reuters &middot; BLS &middot; Al Jazeera &middot; national wires</span></div>
+</div>
+</body>
+</html>
