@@ -13,7 +13,7 @@ schematic world map.
 - **US jobs:** November payrolls shrink by 6,000 (expected +90,000) — the
   first monthly drop since 2020; unemployment eases to 4.0%. The lead
   carries a small drawn bar chart (expected +90,000 vs actual −6,000)
-  with a claim annotation (−6,000 vs +90,000 expected · Sept–Oct revised
+  with a BLS annotation (−6,000 vs +90,000 expected · Sept–Oct revised
   down 78,000 · 178,000 left the workforce).
 - **Bitcoin:** falls below $50,000, first time since August 2024, down
   ~60% from the October peak.
